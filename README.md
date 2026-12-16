@@ -2,7 +2,7 @@
 
 San Buenaventura as markdown + pandoc, with the same architecture as the other books of this folder.
 
-Source: `resistematizar/Itinerario de la Mente a Dios/md/`. It was converted once: later edits to it do not reach `chapters/`.
+Source: `.archive/Itinerario de la Mente a Dios/md/`. It was converted once: later edits to it do not reach `chapters/`.
 
 ## Build
 
