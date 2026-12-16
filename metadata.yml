@@ -1,0 +1,42 @@
+---
+title: "Itinerario de la mente a Dios"
+subtitle: "Itinerarium Mentis in Deum"
+author: San Buenaventura
+rights: CC-BY-SA-4.0
+lang: es-ES
+version: 1.0.0
+mainlang: spanish
+otherlang: spanish
+tags: [pandoc, book]
+toc-title: "Índice"
+documentclass: extbook
+fontsize: 14pt
+# chapters may start on a left page too
+classoption: openany
+linestretch: 1.25
+top-level-division: chapter
+header-includes:
+- \input{templates/geometry.tex}
+- \input{templates/titlepage.tex}
+- \usepackage{graphicx}
+- \usepackage{emptypage}
+- \raggedbottom
+- \usepackage{fancyhdr}
+- \pagestyle{fancy}
+- \fancyhead[RO,LE]{\thepage}
+- \fancyhead[RE,LO]{\footnotesize\leftmark}
+- \fancyfoot{}
+- \hyphenpenalty=10000
+- \exhyphenpenalty=10000
+- \tolerance=9999
+- \setlength{\leftmargini}{0em}
+# "::: right" in filters/layout.lua
+- \newenvironment{rightalign}{\begin{flushright}}{\end{flushright}}
+mainfont: IM FELL English
+mainfontfallback:
+  - "Libertinus Serif:mode=harf"
+  - "DejaVu Sans:mode=harf"
+  - "Takao Mincho:script=cjk"
+  - "Noto Sans Batak:Renderer=Harfbuzz"
+  - "Noto Sans Tai Viet:Renderer=Harfbuzz"
+---
